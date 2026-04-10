@@ -427,7 +427,7 @@
         /* ---------- WIDE INFINITE CAROUSEL – BIG & BOLD ---------- */
         .certificates-carousel {
             position: relative;
-            max-width: 1100px;   /* significantly wider */
+            max-width: 1100px;
             width: 95%;
             margin: 0 auto;
             overflow: hidden;
@@ -446,11 +446,11 @@
             display: flex;
             width: fit-content;
             animation: smoothScroll 26s linear infinite;
-            gap: 1.5rem;         /* spacing between slides */
+            gap: 1.5rem;
         }
         .carousel-slide {
             flex: 0 0 auto;
-            width: 360px;         /* larger slide width */
+            width: 360px;
             padding: 0.8rem 0;
             display: flex;
             justify-content: center;
@@ -458,9 +458,9 @@
         }
         .carousel-slide img {
             width: 100%;
-            max-width: 340px;      /* bigger image */
+            max-width: 340px;
             height: auto;
-            max-height: 240px;     /* taller */
+            max-height: 240px;
             object-fit: contain;
             border-radius: 16px;
             background: rgba(0,0,0,0.3);
@@ -474,17 +474,15 @@
             border-color: rgba(76,201,240,0.3);
         }
 
-        /* smooth infinite - move by exactly 4 slides + gaps */
         @keyframes smoothScroll {
             0% { transform: translateX(0); }
-            100% { transform: translateX(calc(-360px * 4 - 1.5rem * 4)); } /* account for gaps */
+            100% { transform: translateX(calc(-360px * 4 - 1.5rem * 4)); }
         }
-        /* pause on hover */
         .certificates-carousel:hover .carousel-track {
             animation-play-state: paused;
         }
 
-        /* skills bento - UPDATED with DATABASE section and stats */
+        /* skills bento */
         .skills-container {
             display: grid;
             grid-template-columns: repeat(3, 1fr);
@@ -518,7 +516,6 @@
         .fa-html5 { color: #e44d26; }
         .fa-css3-alt { color: #264de4; }
         .fa-code { color: #4cc9f0; }
-        /* database icons will use standard colors via font-awesome, we keep them */
         .skill-card.stats-bento {
             grid-column: span 3;
             flex-direction: row;
@@ -545,8 +542,6 @@
             color: #ddd;
             font-size: 1rem;
         }
-        /* we hide old progress stuff */
-        .skill-progress-container, .skill-item span:last-child { display: none; }
         .skill-icon-group {
             display: flex;
             flex-wrap: wrap;
@@ -563,13 +558,11 @@
         }
         .skill-icon-item i { font-size: 2.8rem; filter: none; }
         .skill-icon-item span { margin-top: 0.3rem; font-size: 0.9rem; color: #ccc; }
-        /* new layout for skills: */
-        .skill-card:nth-child(1) { grid-column: span 2; }  /* backend */
-        .skill-card:nth-child(2) { grid-column: span 1; }  /* frontend */
-        .skill-card:nth-child(3) { grid-column: span 3; }  /* database */
-        .skill-card:nth-child(4) { grid-column: span 3; }  /* stats bento */
+        .skill-card:nth-child(1) { grid-column: span 2; }
+        .skill-card:nth-child(2) { grid-column: span 1; }
+        .skill-card:nth-child(3) { grid-column: span 3; }
+        .skill-card:nth-child(4) { grid-column: span 3; }
 
-        /* responsive adjustments */
         @media (max-width: 1200px) {
             .certificates-carousel { max-width: 95%; }
             .carousel-slide { width: 300px; }
@@ -651,7 +644,7 @@
         .fade-in { opacity: 0; transform: translateY(30px); transition: opacity 0.7s ease, transform 0.7s ease; }
         .fade-in.visible { opacity: 1; transform: translateY(0); }
 
-        /* Image modal for phone view - WITHOUT close button */
+        /* Image modal for phone view */
         .modal {
             display: none;
             position: fixed;
@@ -752,7 +745,6 @@
                 <p>Technologies I work with</p>
             </div>
             <div class="skills-container">
-                <!-- Backend card (unchanged) -->
                 <div class="skill-card fade-in">
                     <h3 style="margin-bottom: 0.8rem;">Backend</h3>
                     <div class="skill-icon-group">
@@ -763,7 +755,6 @@
                         <div class="skill-icon-item"><i class="fab fa-js skill-icon"></i><span>JAVASCRIPT</span></div>
                     </div>
                 </div>
-                <!-- Frontend card (unchanged) -->
                 <div class="skill-card fade-in">
                     <h3 style="margin-bottom: 0.8rem;">Frontend</h3>
                     <div class="skill-icon-group">
@@ -772,7 +763,6 @@
                         <div class="skill-icon-item"><i class="fas fa-code skill-icon"></i><span>XML</span></div>
                     </div>
                 </div>
-                <!-- NEW DATABASE CARD -->
                 <div class="skill-card fade-in">
                     <h3 style="margin-bottom: 0.8rem;">Database</h3>
                     <div class="skill-icon-group">
@@ -783,7 +773,6 @@
                         <div class="skill-icon-item"><i class="fas fa-database"></i><span>SQLite</span></div>
                     </div>
                 </div>
-                <!-- Stats bento: replaced "8 Certifications" with "56 WPM" -->
                 <div class="skill-card stats-bento fade-in">
                     <div class="stat-item"><div class="stat-number">4+</div><div class="stat-label">Years coding</div></div>
                     <div class="stat-item"><div class="stat-number">3+</div><div class="stat-label">Projects</div></div>
@@ -826,43 +815,35 @@
                         <p>Live ProtoType website for FASHION. Click image or visit <a href="https://abhijeetshriv.github.io/FASHION/" target="_blank" class="project-link">FASHION <i class="fas fa-external-link-alt"></i></a></p>
                     </div>
                 </div>
+                <!-- NEW SHIPPING COMPANY PROJECT CARD -->
+                <div class="project-card fade-in">
+                    <div class="project-img-container" onclick="window.open('https://abhijeetshriv.github.io/SHIPPING/', '_blank')">
+                        <img src="images/shipping.png" alt="CURIEM Shipping Co." onerror="this.src='https://via.placeholder.com/400x220/20203a/fff?text=CURIEM+Shipping+Co.'">
+                    </div>
+                    <div class="project-content">
+                        <h3>CURIEM Shipping Co.</h3>
+                        <p>Complete logistics & cargo platform. Ocean freight, air express, overland solutions. Live demo at <a href="https://abhijeetshriv.github.io/SHIPPING/" target="_blank" class="project-link">CURIEM Shipping <i class="fas fa-external-link-alt"></i></a></p>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
 
-    <!-- CERTIFICATES – WIDE INFINITE CAROUSEL (4 IMAGES, SMOOTH) -->
+    <!-- CERTIFICATES – WIDE INFINITE CAROUSEL -->
     <section id="certificates">
         <div class="container">
             <div class="section-title"><h2>Certificates</h2></div>
             <div class="certificates-carousel fade-in">
                 <div class="carousel-track-container">
                     <div class="carousel-track">
-                        <!-- Original 4 slides -->
-                        <div class="carousel-slide">
-                            <img src="images/infinite.png" alt="certificate infinite" onerror="this.src='https://via.placeholder.com/340x220/2a1a4a/fff?text=infinite.png'">
-                        </div>
-                        <div class="carousel-slide">
-                            <img src="images/Ethical.png" alt="certificate ethical" onerror="this.src='https://via.placeholder.com/340x220/1a3a3a/fff?text=Ethical.png'">
-                        </div>
-                        <div class="carousel-slide">
-                            <img src="images/javascript.png" alt="certificate javascript" onerror="this.src='https://via.placeholder.com/340x220/3a2a1a/fff?text=javascript.png'">
-                        </div>
-                        <div class="carousel-slide">
-                            <img src="images/hacking.png" alt="certificate hacking" onerror="this.src='https://via.placeholder.com/340x220/2a1a2a/fff?text=hacking.png'">
-                        </div>
-                        <!-- DUPLICATE set to create seamless loop -->
-                        <div class="carousel-slide">
-                            <img src="images/infinite.png" alt="certificate infinite" onerror="this.src='https://via.placeholder.com/340x220/2a1a4a/fff?text=infinite.png'">
-                        </div>
-                        <div class="carousel-slide">
-                            <img src="images/Ethical.png" alt="certificate ethical" onerror="this.src='https://via.placeholder.com/340x220/1a3a3a/fff?text=Ethical.png'">
-                        </div>
-                        <div class="carousel-slide">
-                            <img src="images/javascript.png" alt="certificate javascript" onerror="this.src='https://via.placeholder.com/340x220/3a2a1a/fff?text=javascript.png'">
-                        </div>
-                        <div class="carousel-slide">
-                            <img src="images/hacking.png" alt="certificate hacking" onerror="this.src='https://via.placeholder.com/340x220/2a1a2a/fff?text=hacking.png'">
-                        </div>
+                        <div class="carousel-slide"><img src="images/infinite.png" alt="certificate infinite" onerror="this.src='https://via.placeholder.com/340x220/2a1a4a/fff?text=infinite.png'"></div>
+                        <div class="carousel-slide"><img src="images/Ethical.png" alt="certificate ethical" onerror="this.src='https://via.placeholder.com/340x220/1a3a3a/fff?text=Ethical.png'"></div>
+                        <div class="carousel-slide"><img src="images/javascript.png" alt="certificate javascript" onerror="this.src='https://via.placeholder.com/340x220/3a2a1a/fff?text=javascript.png'"></div>
+                        <div class="carousel-slide"><img src="images/hacking.png" alt="certificate hacking" onerror="this.src='https://via.placeholder.com/340x220/2a1a2a/fff?text=hacking.png'"></div>
+                        <div class="carousel-slide"><img src="images/infinite.png" alt="certificate infinite" onerror="this.src='https://via.placeholder.com/340x220/2a1a4a/fff?text=infinite.png'"></div>
+                        <div class="carousel-slide"><img src="images/Ethical.png" alt="certificate ethical" onerror="this.src='https://via.placeholder.com/340x220/1a3a3a/fff?text=Ethical.png'"></div>
+                        <div class="carousel-slide"><img src="images/javascript.png" alt="certificate javascript" onerror="this.src='https://via.placeholder.com/340x220/3a2a1a/fff?text=javascript.png'"></div>
+                        <div class="carousel-slide"><img src="images/hacking.png" alt="certificate hacking" onerror="this.src='https://via.placeholder.com/340x220/2a1a2a/fff?text=hacking.png'"></div>
                     </div>
                 </div>
             </div>
@@ -875,9 +856,7 @@
             <div class="contact-container">
                 <div>
                     <div class="contact-detail"><i class="fas fa-envelope"></i> <span>abhijeetshrivas1@outlook.com</span></div>
-                    <!-- GITHUB LINK ADDED -->
                     <div class="contact-detail"><i class="fab fa-github"></i> <a href="https://github.com/AbhijeetShriv" target="_blank">github.com/AbhijeetShriv</a></div>
-                    <!-- MONKEYTYPE LINK ADDED -->
                     <div class="contact-detail"><i class="fas fa-keyboard"></i> <a href="https://monkeytype.com/profile/CURIEM" target="_blank">monkeytype.com/profile/CURIEM</a></div>
                 </div>
                 <div class="contact-form">
@@ -1007,8 +986,6 @@
             modal.addEventListener('click', function() {
                 modal.classList.remove('active');
             });
-
-            // Carousel is pure CSS – wide and smooth
         })();
     </script>
 </body>
